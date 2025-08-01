@@ -1,0 +1,12 @@
+<Vehicles>
+    <Vehicle>
+        <Image>9334-team02_preproject-main/res/IconsAndImages/images.jpg</Image>
+        <Type>SUV</Type>
+        <Model>Montero</Model>
+        <PlateNumber>MUS123</PlateNumber>
+        <Transmission>Manual</Transmission>
+        <GasType>Diesel</GasType>
+        <SeatingCapacity>7</SeatingCapacity>
+        <Availability>true</Availability>
+    </Vehicle>
+</Vehicles>

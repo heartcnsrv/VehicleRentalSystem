@@ -1,0 +1,12 @@
+<Rentals>
+    <Rental>
+        <Username>mustacho</Username>
+        <Image>9334-team02_preproject-main/res/IconsAndImages/images.jpg</Image>
+        <Type>SUV</Type>
+        <Model>Montero</Model>
+        <PlateNumber>MUS123</PlateNumber>
+        <RentalDate>03/6/2025</RentalDate>
+        <ReturnDate>03/8/2025</ReturnDate>
+        <RentalStatus>true</RentalStatus>
+    </Rental>
+</Rentals>
